@@ -1,6 +1,14 @@
-# Awesome-Security-Information-Event-Management-SIEM
+![Awesome SIEM Banner](assets/banner.svg)
 
-## Top Security Information & Event Management (SIEM) Ecosystem
+<p align="left">
+<a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
+<a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+<a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
+</p>
+
+# 🛡️ Awesome-Security-Information-Event-Management-SIEM
+
+## 🌐 Top Security Information & Event Management (SIEM) Ecosystem
 
 
 
@@ -28,216 +36,121 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 
 
-## Table of Contents
+## 📋 Table of Contents
 
-- [SaaS/Hosted Platforms](#saashosted-platforms)
+- [📊 Sector Overview & Market Dynamics](#-sector-overview--market-dynamics)
 
-- [Open-Source GitHub Projects](#open-source-github-projects)
+- [☁️ SaaS/Hosted Platforms](#️-saashosted-platforms)
 
-- [How to Contribute](#how-to-contribute)
+- [🔓 Open-Source GitHub Projects](#-open-source-github-projects)
 
-- [Disclaimer](#disclaimer)
+- [📈 Star History](#-star-history)
 
+- [💖 Support](#-support)
 
+## 📊 Sector Overview & Market Dynamics
 
-## SaaS/Hosted Platforms
+The global Security Information and Event Management (SIEM) market is estimated at **$6.7B–$12.0B in 2026** (growing at ~9%–15% CAGR), driven by cloud migration, compliance mandates, and AI-assisted threat detection. The sector is **moderately concentrated**: a top-tier oligopoly of hyperscalers and legacy leaders (Microsoft Sentinel, Splunk/Cisco, IBM QRadar, SAP) commands the bulk of enterprise spend, while a **highly fragmented edge** of cloud-native disruptors and open-source platforms competes aggressively on log-volume economics and Detection-as-Code.
 
+## ☁️ SaaS/Hosted Platforms
 
+| Platform | Description | Pricing | Free Tier Limit | Company Size (Revenue / Valuation) |
+| --- | --- | --- | --- | --- |
+| **[Microsoft Sentinel](https://microsoft.com)** | Cloud-native SIEM and SOAR platform built on Azure featuring AI-assisted threat analytics, Microsoft Defender XDR integration, and hundreds of data connectors. | Pay-As-You-Go ~$4.30/GB ingested (Analytics tier); commitment tiers from 100 GB/day to 50,000 GB/day | 31-day free trial waiving first 10 GB/day (Analytics tier + Log Analytics), up to 20 workspaces per Azure tenant | ~$331.84B annual revenue (FY2026) |
+| **[IBM Security QRadar SIEM](https://ibm.com)** | Enterprise SIEM solution offering real-time log and network flow correlation, MITRE ATT&CK mapping, offense prioritization, and hybrid cloud visibility. | Starts ~$12,000+/yr on AWS Marketplace (500 EPS / 10,000 FPM); $10,000–$25,000/yr for <2,500 EPS | 14-day or 30-day guided PoC via sales; QRadar Community Edition permanently free (capped at 100 EPS and 5,000 flows/min) | ~$69.87B TTM revenue (2026; FY2025: $67.54B) |
+| **[Splunk Enterprise Security (Cisco)](https://splunk.com)** | Industry-standard enterprise SIEM and SOC platform delivering risk-based alerting, threat intelligence correlation, SPL threat hunting, and SOAR integration. | Starts around $1,800–$2,500+/GB/day annually (list price for low volumes; ES add-on layered on core Splunk) | 30-day ES Essentials / 90-day ES Premier sales-provisioned trial; 14-day Splunk Cloud trial; Splunk Free dev license capped at 500 MB/day | ~$63.33B annual revenue (Cisco FY2026) |
+| **[SAP Enterprise Threat Detection (ETD)](https://sap.com)** | Specialized enterprise SIEM solution designed to monitor SAP landscapes, ERP application logs, and business-critical transactions for insider threats and cyberattacks. | Custom enterprise BTP/CPEA subscription; often included at no extra base license cost with RISE with SAP (S/4HANA Cloud Private Edition) | No self-service free trial; guided PoC / sandbox evaluation via SAP Cloud Appliance Library (CAL) on hyperscalers | ~$41.6B–$43.2B annual revenue (FY2025; €36.8B) |
+| **[Datadog Cloud SIEM](https://datadoghq.com)** | Real-time cloud security monitoring solution analyzing operational and security logs on the fly with out-of-the-box MITRE ATT&CK detection rules. | Starts around $5.00 per million analyzed log events (on-demand), plus Datadog Log Management (~$0.10/GB ingested) | 14-day full-platform free trial (includes Cloud SIEM and Log Management, no credit card required) | ~$4.52B est. annual revenue (FY2026 guidance; FY2025: $3.43B) |
+| **[Exabeam](https://exabeam.com)** | AI-driven SecOps and User and Entity Behavior Analytics (UEBA) platform automating timeline reconstruction, insider threat detection, and TDIR workflows. | Starts ~$31,000–$51,000+/yr (50 GB/day baseline) to ~$75,000+/yr for typical enterprise implementations | No self-service free trial; 30–60 day Proof of Value (POV) pilot with live log ingestion via sales/partners | ~$2.5B–$3.0B valuation (~$300M+ combined est. revenue) |
+| **[LogRhythm (Exabeam)](https://logrhythm.com)** | Enterprise SIEM platform uniting log management, network and endpoint monitoring, UEBA, and compliance reporting for on-premise and hybrid SOCs. | Starts ~$2,000–$28,000/yr for entry-level configurations (billed by GB/day or MPS) | No self-service free trial for core SIEM; limited 5-day (120-hour) LogRhythm Axon trial capped at 15 GB/day via select partners | ~$2.5B–$3.0B combined valuation (~$100M–$170M standalone est. revenue) |
+| **[Sumo Logic Cloud SIEM](https://sumologic.com)** | Cloud-native SIEM offering automated alert triage, entity correlation, compliance reporting, and multi-cloud log analytics. | Enterprise Suite custom quote based on daily log ingestion/analytics credits | 14-day agentic sandbox trial (preloaded sample data); 30-day full-access live-data trial via AWS Marketplace | ~$1.7B acquisition valuation (~$270M–$300M+ est. revenue) |
+| **[Panther](https://panther.com)** | Cloud-scale, Detection-as-Code SIEM built for security engineering teams using Python detection rules, Snowflake/data-lake storage, and CI/CD Git workflows. | Starts at $50,000/yr per 1 TB/month ingestion (AWS Marketplace, 12-month contract, 1-year retention) | No self-serve free trial; time-limited PoC / guided trial arranged via sales team | ~$1.4B valuation (~$56.6M est. revenue) |
+| **[Securonix](https://securonix.com)** | Cloud-native Next-Gen SIEM combining UEBA, behavioral threat detection, threat intelligence, and automated response on a scalable data lake architecture. | Custom GB/day capacity-based tiered bundles (hybrid commitment + overage rates via sales/AWS Marketplace) | No self-service free trial; guided Proof of Concept (PoC) and live demos via sales engineering | ~$1.0B+ growth investment (~$126M est. revenue) |
 
-- **[SAP Enterprise Threat Detection (ETD)](https://sap.com)**  
 
-  Specialized enterprise SIEM solution designed to monitor SAP landscapes, ERP application logs, and business-critical transactions for insider threats and cyberattacks.
 
+## 🔓 Open-Source GitHub Projects
 
+- **[Grafana (`grafana/grafana`)](https://github.com/grafana/grafana)** [![GitHub stars](https://img.shields.io/github/stars/grafana/grafana?style=social&color=white)](https://github.com/grafana/grafana/stargazers)  
+  Open-source analytics and interactive visualization platform widely used for SOC dashboards, security metrics, and unified alerting across SIEM data sources.
 
-- **[Splunk Enterprise Security (Cisco)](https://splunk.com)**  
-
-  Industry-standard enterprise SIEM and SOC platform delivering risk-based alerting, threat intelligence correlation, SPL threat hunting, and SOAR integration.
-
-
-
-- **[Microsoft Sentinel](https://microsoft.com)**  
-
-  Cloud-native SIEM and SOAR platform built on Azure featuring AI-assisted threat analytics, Microsoft Defender XDR integration, and hundreds of data connectors.
-
-
-
-- **[Datadog Cloud SIEM](https://datadoghq.com)**  
-
-  Real-time cloud security monitoring solution analyzing operational and security logs on the fly with out-of-the-box MITRE ATT&CK detection rules.
-
-
-
-- **[Sumo Logic Cloud SIEM](https://sumologic.com)**  
-
-  Cloud-native SIEM offering automated alert triage, entity correlation, compliance reporting, and multi-cloud log analytics.
-
-
-
-- **[Exabeam](https://exabeam.com)**  
-
-  AI-driven SecOps and User and Entity Behavior Analytics (UEBA) platform automating timeline reconstruction, insider threat detection, and TDIR workflows.
-
-
-
-- **[Securonix](https://securonix.com)**  
-
-  Cloud-native Next-Gen SIEM combining UEBA, behavioral threat detection, threat intelligence, and automated response on a scalable data lake architecture.
-
-
-
-- **[LogRhythm (Exabeam)](https://logrhythm.com)**  
-
-  Enterprise SIEM platform uniting log management, network and endpoint monitoring, UEBA, and compliance reporting for on-premise and hybrid SOCs.
-
-
-
-- **[IBM Security QRadar SIEM](https://ibm.com)**  
-
-  Enterprise SIEM solution offering real-time log and network flow correlation, MITRE ATT&CK mapping, offense prioritization, and hybrid cloud visibility.
-
-
-
-- **[Panther](https://panther.com)**  
-
-  Cloud-scale, Detection-as-Code SIEM built for security engineering teams using Python detection rules, Snowflake/data-lake storage, and CI/CD Git workflows.
-
-
-
-## Open-Source GitHub Projects
-
-
-
-- **[Wazuh (`wazuh/wazuh`)](https://github.com)**  
-
-  Leading unified open-source XDR and SIEM platform providing endpoint agents, log data analysis, file integrity monitoring (FIM), vulnerability detection, and active response.
-
-
-
-- **[Elastic Security (`elastic/kibana` & `elastic/detection-rules`)](https://github.com)**  
-
-  Open-source SIEM, endpoint security, and threat hunting suite backed by Elasticsearch with thousands of community-maintained MITRE ATT&CK detection rules.
-
-
-
-- **[OpenSearch Security Analytics (`opensearch-project/security-analytics`)](https://github.com)**  
-
-  Apache 2.0 open-source SIEM solution built into OpenSearch featuring native Sigma rule ingestion, correlation engines, threat intelligence feeds, and alerting.
-
-
-
-- **[Graylog Open (`Graylog2/graylog2-server`)](https://github.com)**  
-
-  Scalable open-source log management and SIEM foundation offering high-speed ingestion pipelines, structured parsing, dashboards, and threshold alerting.
-
-
-
-- **[OpenObserve (`openobserve/openobserve`)](https://github.com)**  
-
-  High-performance, Rust-based open-source observability and log analytics engine increasingly adopted as a cost-efficient, petabyte-scale security data lake.
-
-
-
-- **[SigNoz (`SigNoz/signoz`)](https://github.com)**  
-
-  OpenTelemetry-native open-source observability and log management platform backed by ClickHouse for fast structured security log search and alerting.
-
-
-
-- **[ClickHouse (`ClickHouse/ClickHouse`)](https://github.com)**  
-
+- **[ClickHouse (`ClickHouse/ClickHouse`)](https://github.com/ClickHouse/ClickHouse)** [![GitHub stars](https://img.shields.io/github/stars/ClickHouse/ClickHouse?style=social&color=white)](https://github.com/ClickHouse/ClickHouse/stargazers)  
   Blazing-fast open-source columnar OLAP database widely deployed as the storage and SQL query backbone for modern high-volume open-source security data lakes.
 
+- **[Grafana Loki (`grafana/loki`)](https://github.com/grafana/loki)** [![GitHub stars](https://img.shields.io/github/stars/grafana/loki?style=social&color=white)](https://github.com/grafana/loki/stargazers)  
+  Horizontally scalable, label-indexed log aggregation system paired with LogQL alerts for cloud-native security logs.
 
+- **[osquery (`osquery/osquery`)](https://github.com/osquery/osquery)** [![GitHub stars](https://img.shields.io/github/stars/osquery/osquery?style=social&color=white)](https://github.com/osquery/osquery/stargazers)  
+  SQL-powered OS instrumentation framework streaming structured Linux, Windows, and macOS endpoint telemetry directly into SIEM pipelines.
 
-- **[Matano (`matanolabs/matano`)](https://github.com)**  
-
-  Open-source cloud-native Security Lake platform for AWS (Panther alternative) ingesting logs into Apache Iceberg tables with Python Detection-as-Code rules.
-
-
-
-- **[Sigma (`SigmaHQ/sigma`)](https://github.com)**  
-
-  Generic, vendor-agnostic open-source signature format and rule repository enabling detection engineers to write portable SIEM detections compiled to any backend.
-
-
-
-- **[Vector (`vectordotdev/vector`)](https://github.com)**  
-
+- **[Vector (`vectordotdev/vector`)](https://github.com/vectordotdev/vector)** [![GitHub stars](https://img.shields.io/github/stars/vectordotdev/vector?style=social&color=white)](https://github.com/vectordotdev/vector/stargazers)  
   Ultra-fast, lightweight open-source telemetry pipeline written in Rust for collecting, scrubbing PII, normalizing (OCSF), and routing security logs to SIEMs.
 
+- **[Elastic Kibana (`elastic/kibana`)](https://github.com/elastic/kibana)** [![GitHub stars](https://img.shields.io/github/stars/elastic/kibana?style=social&color=white)](https://github.com/elastic/kibana/stargazers)  
+  Open-source SIEM, endpoint security, and threat hunting UI backed by Elasticsearch for log exploration, timeline investigation, and case management.
 
+- **[Wazuh (`wazuh/wazuh`)](https://github.com/wazuh/wazuh)** [![GitHub stars](https://img.shields.io/github/stars/wazuh/wazuh?style=social&color=white)](https://github.com/wazuh/wazuh/stargazers)  
+  Leading unified open-source XDR and SIEM platform providing endpoint agents, log data analysis, file integrity monitoring (FIM), vulnerability detection, and active response.
 
-- **[Fluent Bit (`fluent/fluent-bit`)](https://github.com)**  
+- **[CrowdSec (`crowdsecurity/crowdsec`)](https://github.com/crowdsecurity/crowdsec)** [![GitHub stars](https://img.shields.io/github/stars/crowdsecurity/crowdsec?style=social&color=white)](https://github.com/crowdsecurity/crowdsec/stargazers)  
+  Collaborative open-source log-based intrusion detection and automated bouncer remediation across servers and proxies.
 
-  CNCF graduated high-performance log and metrics processor written in C, ideal for forwarding container, Kubernetes, and Linux security logs to SIEM backends.
+- **[OpenSearch (`opensearch-project/OpenSearch`)](https://github.com/opensearch-project/OpenSearch)** [![GitHub stars](https://img.shields.io/github/stars/opensearch-project/OpenSearch?style=social&color=white)](https://github.com/opensearch-project/OpenSearch/stargazers)  
+  Apache 2.0 open-source search and analytics engine powering OpenSearch Security Analytics with native Sigma rule ingestion and alerting.
 
+- **[Keep (`keephq/keep`)](https://github.com/keephq/keep)** [![GitHub stars](https://img.shields.io/github/stars/keephq/keep?style=social&color=white)](https://github.com/keephq/keep/stargazers)  
+  Open-source alert management and AIOps console deduplicating, correlating, and routing alerts across SIEM and monitoring tools.
 
+- **[Sigma (`SigmaHQ/sigma`)](https://github.com/SigmaHQ/sigma)** [![GitHub stars](https://img.shields.io/github/stars/SigmaHQ/sigma?style=social&color=white)](https://github.com/SigmaHQ/sigma/stargazers)  
+  Generic, vendor-agnostic open-source signature format and rule repository enabling detection engineers to write portable SIEM detections compiled to any backend.
 
-- **[Logstash (`elastic/logstash`)](https://github.com)**  
+- **[OpenCTI (`OpenCTI-Platform/opencti`)](https://github.com/OpenCTI-Platform/opencti)** [![GitHub stars](https://img.shields.io/github/stars/OpenCTI-Platform/opencti?style=social&color=white)](https://github.com/OpenCTI-Platform/opencti/stargazers)  
+  Open-source Threat Intelligence Platform feeding curated STIX/TAXII Indicators of Compromise (IOCs) directly into SIEM correlation engines.
 
-  Established open-source server-side data processing pipeline with hundreds of input, Grok/JSON filter, and output plugins for SIEM log ingestion.
+- **[Falco (`falcosecurity/falco`)](https://github.com/falcosecurity/falco)** [![GitHub stars](https://img.shields.io/github/stars/falcosecurity/falco?style=social&color=white)](https://github.com/falcosecurity/falco/stargazers)  
+  CNCF cloud-native runtime security streaming anomalous Linux syscall and Kubernetes container alerts into SIEMs.
 
-
-
-- **[Suricata (`OISF/suricata`)](https://github.com)**  
-
-  High-performance, multi-threaded open-source Network IDS, IPS, and Network Security Monitoring (NSM) engine feeding EVE JSON alerts into SIEMs.
-
-
-
-- **[Zeek (`zeek/zeek`)](https://github.com)**  
-
+- **[Zeek (`zeek/zeek`)](https://github.com/zeek/zeek)** [![GitHub stars](https://img.shields.io/github/stars/zeek/zeek?style=social&color=white)](https://github.com/zeek/zeek/stargazers)  
   Industry-standard open-source network security monitor generating rich, structured protocol logs (DNS, HTTP, TLS/JA4, SMB, Kerberos) for deep SIEM threat hunting.
 
+- **[Fluent Bit (`fluent/fluent-bit`)](https://github.com/fluent/fluent-bit)** [![GitHub stars](https://img.shields.io/github/stars/fluent/fluent-bit?style=social&color=white)](https://github.com/fluent/fluent-bit/stargazers)  
+  CNCF graduated high-performance log and metrics processor written in C, ideal for forwarding container, Kubernetes, and Linux security logs to SIEM backends.
 
+- **[Graylog Open (`Graylog2/graylog2-server`)](https://github.com/Graylog2/graylog2-server)** [![GitHub stars](https://img.shields.io/github/stars/Graylog2/graylog2-server?style=social&color=white)](https://github.com/Graylog2/graylog2-server/stargazers)  
+  Scalable open-source log management and SIEM foundation offering high-speed ingestion pipelines, structured parsing, dashboards, and threshold alerting.
 
-- **[Malcolm (`idaholab/Malcolm`)](https://github.com)**  
+- **[Suricata (`OISF/suricata`)](https://github.com/OISF/suricata)** [![GitHub stars](https://img.shields.io/github/stars/OISF/suricata?style=social&color=white)](https://github.com/OISF/suricata/stargazers)  
+  High-performance, multi-threaded open-source Network IDS, IPS, and Network Security Monitoring (NSM) engine feeding EVE JSON alerts into SIEMs.
 
-  Powerful, easily deployable open-source network traffic analysis suite uniting Arkime full-packet capture, Zeek, Suricata, and OpenSearch SIEM dashboards.
+- **[MISP (`MISP/MISP`)](https://github.com/MISP/MISP)** [![GitHub stars](https://img.shields.io/github/stars/MISP/MISP?style=social&color=white)](https://github.com/MISP/MISP/stargazers)  
+  Open-source Threat Intelligence Sharing Platform feeding curated IOCs and threat context directly into SIEM correlation engines.
 
+- **[Security Onion (`security-onion-solutions/securityonion`)](https://github.com/security-onion-solutions/securityonion)** [![GitHub stars](https://img.shields.io/github/stars/security-onion-solutions/securityonion?style=social&color=white)](https://github.com/security-onion-solutions/securityonion/stargazers)  
+  Free and open-source Linux distribution for threat hunting, enterprise security monitoring, and log management integrating Suricata, Zeek, Wazuh, and Kibana.
 
-
-- **[osquery (`osquery/osquery`) & Fleet (`fleetdm/fleet`)](https://github.com)**  
-
-  SQL-powered OS instrumentation framework and fleet manager streaming structured Linux, Windows, and macOS endpoint telemetry directly into SIEM pipelines.
-
-
-
-- **[Velociraptor (`Velocidex/velociraptor`)](https://github.com)**  
-
+- **[Velociraptor (`Velocidex/velociraptor`)](https://github.com/Velocidex/velociraptor)** [![GitHub stars](https://img.shields.io/github/stars/Velocidex/velociraptor?style=social&color=white)](https://github.com/Velocidex/velociraptor/stargazers)  
   Advanced open-source endpoint visibility, digital forensics, and incident response (DFIR) tool using VQL queries to hunt across thousands of hosts in real time.
 
-
-
-- **[TheHive (`TheHive-Project/TheHive`)](https://github.com)**  
-
+- **[TheHive (`TheHive-Project/TheHive`)](https://github.com/TheHive-Project/TheHive)** [![GitHub stars](https://img.shields.io/github/stars/TheHive-Project/TheHive?style=social&color=white)](https://github.com/TheHive-Project/TheHive/stargazers)  
   Scalable, open-source Security Incident Response Platform (SIRP) enabling SOC teams to triage SIEM alerts, track observables, and collaborate on investigations.
 
+- **[Elastic Detection Rules (`elastic/detection-rules`)](https://github.com/elastic/detection-rules)** [![GitHub stars](https://img.shields.io/github/stars/elastic/detection-rules?style=social&color=white)](https://github.com/elastic/detection-rules/stargazers)  
+  Thousands of community-maintained MITRE ATT&CK detection rules for Elastic Security.
 
-
-- **[Shuffle (`Shuffle/Shuffle`)](https://github.com)**  
-
+- **[Shuffle (`Shuffle/Shuffle`)](https://github.com/Shuffle/Shuffle)** [![GitHub stars](https://img.shields.io/github/stars/Shuffle/Shuffle?style=social&color=white)](https://github.com/Shuffle/Shuffle/stargazers)  
   Open-source Security Orchestration, Automation, and Response (SOAR) platform connecting SIEM alerts, EDR agents, threat intel APIs, and ticketing systems visually.
 
+- **[Open Cybersecurity Schema Framework (`ocsf/ocsf-schema`)](https://github.com/ocsf/ocsf-schema)** [![GitHub stars](https://img.shields.io/github/stars/ocsf/ocsf-schema?style=social&color=white)](https://github.com/ocsf/ocsf-schema/stargazers)  
+  Vendor-neutral open standard normalizing security logs across EDR, cloud, firewall, and SIEM platforms.
 
+## 📈 Star History
 
-- **[MISP (`MISP/MISP`) & OpenCTI (`OpenCTI-Platform/opencti`)](https://github.com)**  
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Security-Information-Event-Management-SIEM&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Security-Information-Event-Management-SIEM&type=date&legend=top-left)
 
-  Leading open-source Threat Intelligence Platforms feeding curated STIX/TAXII Indicators of Compromise (IOCs) directly into SIEM correlation engines.
+## 💖 Support
 
-
-
-### Additional Strong Open-Source Options
-
-
-
-- **[Open Cybersecurity Schema Framework (`ocsf/ocsf-schema`)](https://github.com)** for the vendor-neutral open standard normalizing security logs across EDR, cloud, firewall, and SIEM platforms.
-
-- **[Falco (`falcosecurity/falco`)](https://github.com)** for CNCF cloud-native runtime security streaming anomalous Linux syscall and Kubernetes container alerts into SIEMs.
-
-- **[CrowdSec (`crowdsecurity/crowdsec`)](https://github.com)** for collaborative open-source log-based intrusion detection and automated bouncer remediation across servers and proxies.
-
-- **[Grafana Loki (`grafana/loki`)](https://github.com)** for a horizontally scalable, label-indexed log aggregation system paired with LogQL alerts for cloud-native security logs.
-
-- **[Keep (`keephq/keep`)](https://github.com)** for an open-source alert management and AIOps console deduplicating, correlating, and routing alerts across SIEM and monitoring tools.
+Thank you for exploring this repository! 🙏 If you found this curated SIEM list helpful, please consider:
+- ⭐ **Starring** the repository
+- 🍴 **Forking** and contributing via Pull Requests
+- 📢 **Sharing** it with your security & DevSecOps community
+- ☕ **Buying me a coffee** on my [GitHub Sponsors Dashboard](https://github.com/sponsors/ishandutta2007)
