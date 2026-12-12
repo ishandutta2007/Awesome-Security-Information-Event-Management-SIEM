@@ -71,76 +71,76 @@ The global Security Information and Event Management (SIEM) market is estimated 
 
 ## 🔓 Open-Source GitHub Projects
 
-- **[Grafana (`grafana/grafana`)](https://github.com/grafana/grafana)** [![GitHub stars](https://img.shields.io/github/stars/grafana/grafana?style=social&color=white)](https://github.com/grafana/grafana/stargazers)  
+- **[Grafana (`grafana/grafana`)](https://github.com/grafana/grafana)** [![GitHub_Stars](https://img.shields.io/github/stars/grafana/grafana?style=social&color=white)](https://github.com/grafana/grafana/stargazers)  
   Open-source analytics and interactive visualization platform widely used for SOC dashboards, security metrics, and unified alerting across SIEM data sources.
 
-- **[ClickHouse (`ClickHouse/ClickHouse`)](https://github.com/ClickHouse/ClickHouse)** [![GitHub stars](https://img.shields.io/github/stars/ClickHouse/ClickHouse?style=social&color=white)](https://github.com/ClickHouse/ClickHouse/stargazers)  
+- **[ClickHouse (`ClickHouse/ClickHouse`)](https://github.com/ClickHouse/ClickHouse)** [![GitHub_Stars](https://img.shields.io/github/stars/ClickHouse/ClickHouse?style=social&color=white)](https://github.com/ClickHouse/ClickHouse/stargazers)  
   Blazing-fast open-source columnar OLAP database widely deployed as the storage and SQL query backbone for modern high-volume open-source security data lakes.
 
-- **[Grafana Loki (`grafana/loki`)](https://github.com/grafana/loki)** [![GitHub stars](https://img.shields.io/github/stars/grafana/loki?style=social&color=white)](https://github.com/grafana/loki/stargazers)  
+- **[Grafana Loki (`grafana/loki`)](https://github.com/grafana/loki)** [![GitHub_Stars](https://img.shields.io/github/stars/grafana/loki?style=social&color=white)](https://github.com/grafana/loki/stargazers)  
   Horizontally scalable, label-indexed log aggregation system paired with LogQL alerts for cloud-native security logs.
 
-- **[osquery (`osquery/osquery`)](https://github.com/osquery/osquery)** [![GitHub stars](https://img.shields.io/github/stars/osquery/osquery?style=social&color=white)](https://github.com/osquery/osquery/stargazers)  
+- **[osquery (`osquery/osquery`)](https://github.com/osquery/osquery)** [![GitHub_Stars](https://img.shields.io/github/stars/osquery/osquery?style=social&color=white)](https://github.com/osquery/osquery/stargazers)  
   SQL-powered OS instrumentation framework streaming structured Linux, Windows, and macOS endpoint telemetry directly into SIEM pipelines.
 
-- **[Vector (`vectordotdev/vector`)](https://github.com/vectordotdev/vector)** [![GitHub stars](https://img.shields.io/github/stars/vectordotdev/vector?style=social&color=white)](https://github.com/vectordotdev/vector/stargazers)  
+- **[Vector (`vectordotdev/vector`)](https://github.com/vectordotdev/vector)** [![GitHub_Stars](https://img.shields.io/github/stars/vectordotdev/vector?style=social&color=white)](https://github.com/vectordotdev/vector/stargazers)  
   Ultra-fast, lightweight open-source telemetry pipeline written in Rust for collecting, scrubbing PII, normalizing (OCSF), and routing security logs to SIEMs.
 
-- **[Elastic Kibana (`elastic/kibana`)](https://github.com/elastic/kibana)** [![GitHub stars](https://img.shields.io/github/stars/elastic/kibana?style=social&color=white)](https://github.com/elastic/kibana/stargazers)  
+- **[Elastic Kibana (`elastic/kibana`)](https://github.com/elastic/kibana)** [![GitHub_Stars](https://img.shields.io/github/stars/elastic/kibana?style=social&color=white)](https://github.com/elastic/kibana/stargazers)  
   Open-source SIEM, endpoint security, and threat hunting UI backed by Elasticsearch for log exploration, timeline investigation, and case management.
 
-- **[Wazuh (`wazuh/wazuh`)](https://github.com/wazuh/wazuh)** [![GitHub stars](https://img.shields.io/github/stars/wazuh/wazuh?style=social&color=white)](https://github.com/wazuh/wazuh/stargazers)  
+- **[Wazuh (`wazuh/wazuh`)](https://github.com/wazuh/wazuh)** [![GitHub_Stars](https://img.shields.io/github/stars/wazuh/wazuh?style=social&color=white)](https://github.com/wazuh/wazuh/stargazers)  
   Leading unified open-source XDR and SIEM platform providing endpoint agents, log data analysis, file integrity monitoring (FIM), vulnerability detection, and active response.
 
-- **[CrowdSec (`crowdsecurity/crowdsec`)](https://github.com/crowdsecurity/crowdsec)** [![GitHub stars](https://img.shields.io/github/stars/crowdsecurity/crowdsec?style=social&color=white)](https://github.com/crowdsecurity/crowdsec/stargazers)  
+- **[CrowdSec (`crowdsecurity/crowdsec`)](https://github.com/crowdsecurity/crowdsec)** [![GitHub_Stars](https://img.shields.io/github/stars/crowdsecurity/crowdsec?style=social&color=white)](https://github.com/crowdsecurity/crowdsec/stargazers)  
   Collaborative open-source log-based intrusion detection and automated bouncer remediation across servers and proxies.
 
-- **[OpenSearch (`opensearch-project/OpenSearch`)](https://github.com/opensearch-project/OpenSearch)** [![GitHub stars](https://img.shields.io/github/stars/opensearch-project/OpenSearch?style=social&color=white)](https://github.com/opensearch-project/OpenSearch/stargazers)  
+- **[OpenSearch (`opensearch-project/OpenSearch`)](https://github.com/opensearch-project/OpenSearch)** [![GitHub_Stars](https://img.shields.io/github/stars/opensearch-project/OpenSearch?style=social&color=white)](https://github.com/opensearch-project/OpenSearch/stargazers)  
   Apache 2.0 open-source search and analytics engine powering OpenSearch Security Analytics with native Sigma rule ingestion and alerting.
 
-- **[Keep (`keephq/keep`)](https://github.com/keephq/keep)** [![GitHub stars](https://img.shields.io/github/stars/keephq/keep?style=social&color=white)](https://github.com/keephq/keep/stargazers)  
+- **[Keep (`keephq/keep`)](https://github.com/keephq/keep)** [![GitHub_Stars](https://img.shields.io/github/stars/keephq/keep?style=social&color=white)](https://github.com/keephq/keep/stargazers)  
   Open-source alert management and AIOps console deduplicating, correlating, and routing alerts across SIEM and monitoring tools.
 
-- **[Sigma (`SigmaHQ/sigma`)](https://github.com/SigmaHQ/sigma)** [![GitHub stars](https://img.shields.io/github/stars/SigmaHQ/sigma?style=social&color=white)](https://github.com/SigmaHQ/sigma/stargazers)  
+- **[Sigma (`SigmaHQ/sigma`)](https://github.com/SigmaHQ/sigma)** [![GitHub_Stars](https://img.shields.io/github/stars/SigmaHQ/sigma?style=social&color=white)](https://github.com/SigmaHQ/sigma/stargazers)  
   Generic, vendor-agnostic open-source signature format and rule repository enabling detection engineers to write portable SIEM detections compiled to any backend.
 
-- **[OpenCTI (`OpenCTI-Platform/opencti`)](https://github.com/OpenCTI-Platform/opencti)** [![GitHub stars](https://img.shields.io/github/stars/OpenCTI-Platform/opencti?style=social&color=white)](https://github.com/OpenCTI-Platform/opencti/stargazers)  
+- **[OpenCTI (`OpenCTI-Platform/opencti`)](https://github.com/OpenCTI-Platform/opencti)** [![GitHub_Stars](https://img.shields.io/github/stars/OpenCTI-Platform/opencti?style=social&color=white)](https://github.com/OpenCTI-Platform/opencti/stargazers)  
   Open-source Threat Intelligence Platform feeding curated STIX/TAXII Indicators of Compromise (IOCs) directly into SIEM correlation engines.
 
-- **[Falco (`falcosecurity/falco`)](https://github.com/falcosecurity/falco)** [![GitHub stars](https://img.shields.io/github/stars/falcosecurity/falco?style=social&color=white)](https://github.com/falcosecurity/falco/stargazers)  
+- **[Falco (`falcosecurity/falco`)](https://github.com/falcosecurity/falco)** [![GitHub_Stars](https://img.shields.io/github/stars/falcosecurity/falco?style=social&color=white)](https://github.com/falcosecurity/falco/stargazers)  
   CNCF cloud-native runtime security streaming anomalous Linux syscall and Kubernetes container alerts into SIEMs.
 
-- **[Zeek (`zeek/zeek`)](https://github.com/zeek/zeek)** [![GitHub stars](https://img.shields.io/github/stars/zeek/zeek?style=social&color=white)](https://github.com/zeek/zeek/stargazers)  
+- **[Zeek (`zeek/zeek`)](https://github.com/zeek/zeek)** [![GitHub_Stars](https://img.shields.io/github/stars/zeek/zeek?style=social&color=white)](https://github.com/zeek/zeek/stargazers)  
   Industry-standard open-source network security monitor generating rich, structured protocol logs (DNS, HTTP, TLS/JA4, SMB, Kerberos) for deep SIEM threat hunting.
 
-- **[Fluent Bit (`fluent/fluent-bit`)](https://github.com/fluent/fluent-bit)** [![GitHub stars](https://img.shields.io/github/stars/fluent/fluent-bit?style=social&color=white)](https://github.com/fluent/fluent-bit/stargazers)  
+- **[Fluent Bit (`fluent/fluent-bit`)](https://github.com/fluent/fluent-bit)** [![GitHub_Stars](https://img.shields.io/github/stars/fluent/fluent-bit?style=social&color=white)](https://github.com/fluent/fluent-bit/stargazers)  
   CNCF graduated high-performance log and metrics processor written in C, ideal for forwarding container, Kubernetes, and Linux security logs to SIEM backends.
 
-- **[Graylog Open (`Graylog2/graylog2-server`)](https://github.com/Graylog2/graylog2-server)** [![GitHub stars](https://img.shields.io/github/stars/Graylog2/graylog2-server?style=social&color=white)](https://github.com/Graylog2/graylog2-server/stargazers)  
+- **[Graylog Open (`Graylog2/graylog2-server`)](https://github.com/Graylog2/graylog2-server)** [![GitHub_Stars](https://img.shields.io/github/stars/Graylog2/graylog2-server?style=social&color=white)](https://github.com/Graylog2/graylog2-server/stargazers)  
   Scalable open-source log management and SIEM foundation offering high-speed ingestion pipelines, structured parsing, dashboards, and threshold alerting.
 
-- **[Suricata (`OISF/suricata`)](https://github.com/OISF/suricata)** [![GitHub stars](https://img.shields.io/github/stars/OISF/suricata?style=social&color=white)](https://github.com/OISF/suricata/stargazers)  
+- **[Suricata (`OISF/suricata`)](https://github.com/OISF/suricata)** [![GitHub_Stars](https://img.shields.io/github/stars/OISF/suricata?style=social&color=white)](https://github.com/OISF/suricata/stargazers)  
   High-performance, multi-threaded open-source Network IDS, IPS, and Network Security Monitoring (NSM) engine feeding EVE JSON alerts into SIEMs.
 
-- **[MISP (`MISP/MISP`)](https://github.com/MISP/MISP)** [![GitHub stars](https://img.shields.io/github/stars/MISP/MISP?style=social&color=white)](https://github.com/MISP/MISP/stargazers)  
+- **[MISP (`MISP/MISP`)](https://github.com/MISP/MISP)** [![GitHub_Stars](https://img.shields.io/github/stars/MISP/MISP?style=social&color=white)](https://github.com/MISP/MISP/stargazers)  
   Open-source Threat Intelligence Sharing Platform feeding curated IOCs and threat context directly into SIEM correlation engines.
 
-- **[Security Onion (`security-onion-solutions/securityonion`)](https://github.com/security-onion-solutions/securityonion)** [![GitHub stars](https://img.shields.io/github/stars/security-onion-solutions/securityonion?style=social&color=white)](https://github.com/security-onion-solutions/securityonion/stargazers)  
+- **[Security Onion (`security-onion-solutions/securityonion`)](https://github.com/security-onion-solutions/securityonion)** [![GitHub_Stars](https://img.shields.io/github/stars/security-onion-solutions/securityonion?style=social&color=white)](https://github.com/security-onion-solutions/securityonion/stargazers)  
   Free and open-source Linux distribution for threat hunting, enterprise security monitoring, and log management integrating Suricata, Zeek, Wazuh, and Kibana.
 
-- **[Velociraptor (`Velocidex/velociraptor`)](https://github.com/Velocidex/velociraptor)** [![GitHub stars](https://img.shields.io/github/stars/Velocidex/velociraptor?style=social&color=white)](https://github.com/Velocidex/velociraptor/stargazers)  
+- **[Velociraptor (`Velocidex/velociraptor`)](https://github.com/Velocidex/velociraptor)** [![GitHub_Stars](https://img.shields.io/github/stars/Velocidex/velociraptor?style=social&color=white)](https://github.com/Velocidex/velociraptor/stargazers)  
   Advanced open-source endpoint visibility, digital forensics, and incident response (DFIR) tool using VQL queries to hunt across thousands of hosts in real time.
 
-- **[TheHive (`TheHive-Project/TheHive`)](https://github.com/TheHive-Project/TheHive)** [![GitHub stars](https://img.shields.io/github/stars/TheHive-Project/TheHive?style=social&color=white)](https://github.com/TheHive-Project/TheHive/stargazers)  
+- **[TheHive (`TheHive-Project/TheHive`)](https://github.com/TheHive-Project/TheHive)** [![GitHub_Stars](https://img.shields.io/github/stars/TheHive-Project/TheHive?style=social&color=white)](https://github.com/TheHive-Project/TheHive/stargazers)  
   Scalable, open-source Security Incident Response Platform (SIRP) enabling SOC teams to triage SIEM alerts, track observables, and collaborate on investigations.
 
-- **[Elastic Detection Rules (`elastic/detection-rules`)](https://github.com/elastic/detection-rules)** [![GitHub stars](https://img.shields.io/github/stars/elastic/detection-rules?style=social&color=white)](https://github.com/elastic/detection-rules/stargazers)  
+- **[Elastic Detection Rules (`elastic/detection-rules`)](https://github.com/elastic/detection-rules)** [![GitHub_Stars](https://img.shields.io/github/stars/elastic/detection-rules?style=social&color=white)](https://github.com/elastic/detection-rules/stargazers)  
   Thousands of community-maintained MITRE ATT&CK detection rules for Elastic Security.
 
-- **[Shuffle (`Shuffle/Shuffle`)](https://github.com/Shuffle/Shuffle)** [![GitHub stars](https://img.shields.io/github/stars/Shuffle/Shuffle?style=social&color=white)](https://github.com/Shuffle/Shuffle/stargazers)  
+- **[Shuffle (`Shuffle/Shuffle`)](https://github.com/Shuffle/Shuffle)** [![GitHub_Stars](https://img.shields.io/github/stars/Shuffle/Shuffle?style=social&color=white)](https://github.com/Shuffle/Shuffle/stargazers)  
   Open-source Security Orchestration, Automation, and Response (SOAR) platform connecting SIEM alerts, EDR agents, threat intel APIs, and ticketing systems visually.
 
-- **[Open Cybersecurity Schema Framework (`ocsf/ocsf-schema`)](https://github.com/ocsf/ocsf-schema)** [![GitHub stars](https://img.shields.io/github/stars/ocsf/ocsf-schema?style=social&color=white)](https://github.com/ocsf/ocsf-schema/stargazers)  
+- **[Open Cybersecurity Schema Framework (`ocsf/ocsf-schema`)](https://github.com/ocsf/ocsf-schema)** [![GitHub_Stars](https://img.shields.io/github/stars/ocsf/ocsf-schema?style=social&color=white)](https://github.com/ocsf/ocsf-schema/stargazers)  
   Vendor-neutral open standard normalizing security logs across EDR, cloud, firewall, and SIEM platforms.
 
 ## 📈 Star History
